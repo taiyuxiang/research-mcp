@@ -1,0 +1,4 @@
+# Replace python with the absolute path of the interpreter in the installed environment.
+[mcp_servers.research_public]
+command = "python"
+args = ["-I", "-B", "-m", "research_mcp", "--demo"]

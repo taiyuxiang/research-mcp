@@ -1,0 +1,33 @@
+# Build, test and interpreter output
+/.venv/
+/venv/
+/dist/
+/build/
+*.egg-info/
+*.whl
+*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Local configuration and runtime data
+.env*
+*.local.*
+*.key
+*.pem
+*.p12
+*.log
+*.sqlite*
+*.db*
+*.jsonl
+*.pdf
+.research-public
+/workspace/
+/archive/
+/data/
+/catalog.json
+*.tmp
+.DS_Store
+Thumbs.db

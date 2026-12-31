@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "research-public": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-m",
+        "research_mcp",
+        "--demo"
+      ]
+    }
+  }
+}

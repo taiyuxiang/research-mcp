@@ -1,0 +1,47 @@
+[
+  {
+    "share": true,
+    "title": "Fictional study: Shelf labels and search time",
+    "year": "2023",
+    "authors": "Example Lab",
+    "url": "https://example.org/study/labels",
+    "pages": [
+      "This fictional task measured the time needed to find a shelf label. Every participant used the paper labels first.",
+      "The median search time fell from 18 seconds to 12 seconds. The team did not separate practice from the label design."
+    ],
+    "type": "paper"
+  },
+  {
+    "share": true,
+    "title": "Fictional replication: Counterbalanced shelf labels",
+    "year": "2024",
+    "authors": "Example Lab",
+    "url": "https://example.org/study/order",
+    "pages": [
+      "The order of the two designs was counterbalanced. Each participant tried both kinds of shelf labels.",
+      "The two conditions had the same median search time. These results do not show that a different label alone saves time."
+    ],
+    "type": "paper"
+  },
+  {
+    "share": true,
+    "title": "虚构研究：标签与查找时间",
+    "year": "2024",
+    "url": "https://example.org/study/labels-cn",
+    "pages": [
+      "这是一份演示用虚构材料。每名参与者都先试用纸质标签，再试用电子标签。",
+      "查找时间的中位数从18秒缩短到12秒。研究没有区分熟悉任务的影响和标签设计的影响。"
+    ],
+    "type": "paper"
+  },
+  {
+    "share": true,
+    "title": "Fictional abstract: label color",
+    "year": "2024",
+    "url": "https://example.org/study/abstract",
+    "abstract": "Only a short abstract about shelf label color is available.",
+    "pages": [],
+    "level": "abstract",
+    "type": "paper"
+  }
+]

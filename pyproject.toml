@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-mcp-public"
+version = "7.9.1"
+description = "A local-first evidence workflow, independent of host accounts and chat histories."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp>=1.26,<2", "pydantic>=2.11,<3",
+  "pypdf>=6.6,<7", "beautifulsoup4>=4.12,<5", "defusedxml>=0.7.1,<1"
+]
+
+[project.scripts]
+research-mcp-public = "research_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["research_mcp"]
+
+[tool.setuptools.package-data]
+research_mcp = ["fictional.json"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 112
+
+[tool.ruff.format]
+quote-style = "preserve"
